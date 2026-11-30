@@ -855,6 +855,8 @@ const PEDRERIA_TOTAL = 63;               // cuántas piedras hay
 // Piedras VENDIDAS: agrega el número cuando se venda, ej: { 5:true, 12:true }
 const PEDRERIA_VENDIDAS = {
   6:true, 7:true, 8:true, 9:true, 19:true, 22:true, 23:true,
+  // ---- ACTUALIZACIÓN 30 nov ----
+  3:true, 10:true, 11:true, 14:true, 20:true, 24:true, 37:true, 41:true, 49:true, 50:true, 58:true,
 };
 let piedraIdx = 1;                       // piedra que se está viendo
 function piedrasDisp(){ const a=[]; for(let i=1;i<=PEDRERIA_TOTAL;i++) if(!PEDRERIA_VENDIDAS[i]) a.push(i); return a; }
