@@ -771,8 +771,7 @@ const AGOTADOS = {
   "medallon/febrero-2023/1":true,
   "medallon/abril-2023/4":true,
   "bordadas/milhojas/4":true,"bordadas/milhojas/10":true,
-  "varios/zareth/2":true,"varios/zareth/19":true,
-  "varios/zareth/1":true,"varios/zareth/9":true,"varios/zareth/20":true,  "varios/ana-2023/3":true,"varios/ana-2023/4":true,"varios/ana-2023/16":true,
+  "varios/ana-2023/3":true,"varios/ana-2023/4":true,"varios/ana-2023/16":true,
   "varios/dan-2023/4":true,"varios/dan-2025/5":true,"varios/dan-2025/10":true,
   "varios/arco/11":true,"varios/arco/14":true,
   "varios/jael-2023/5":true,"varios/jael-2023/6":true,
@@ -869,13 +868,15 @@ const PEDRERIA_TOTAL = 71;               // cuántas piedras hay
 const PEDRERIA_VENDIDAS = {
   6:true, 7:true, 8:true, 9:true, 19:true, 22:true, 23:true,
   // ---- ACTUALIZACIÓN 30 nov ----
-  3:true, 10:true, 11:true, 14:true, 16:true, 20:true, 24:true, 37:true, 41:true, 49:true, 50:true, 58:true,
+  3:true, 11:true, 14:true, 16:true, 20:true, 37:true, 41:true, 49:true, 50:true, 58:true,
   // ---- ACTUALIZACIÓN 1 dic ----
-  5:true, 17:true, 29:true, 48:true,
+  5:true, 17:true, 48:true,
   // ---- ACTUALIZACIÓN 2 dic ----
   12:true, 15:true, 21:true, 28:true, 40:true,
   // ---- ACTUALIZACIÓN 7 dic ----
   1:true, 36:true, 38:true, 39:true, 69:true,
+  // ---- ACTUALIZACIÓN 8 dic (10,24,29 vuelven; se quitan estas) ----
+  4:true, 25:true, 34:true, 43:true, 45:true, 46:true, 52:true, 59:true, 61:true, 66:true,
 };
 let piedraIdx = 1;                       // piedra que se está viendo
 function piedrasDisp(){ const a=[]; for(let i=1;i<=PEDRERIA_TOTAL;i++) if(!PEDRERIA_VENDIDAS[i]) a.push(i); return a; }
